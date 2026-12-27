@@ -1,0 +1,6 @@
+Chinese Chess Practical Dataset (CCPD)
+Source: https://github.com/Yvonne761/Chinese-Chess-Practical-Dataset
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Attribution: Copyright (c) 2026 Yu-Han Tseng
+Changes: selected FEN positions from Dataset/中局 and Dataset/殘局, labeled with Pikafish
+50k-node scores, and used as starting positions for engine games against Pikafish.

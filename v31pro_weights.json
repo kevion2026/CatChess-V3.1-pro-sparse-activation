@@ -1,0 +1,2215 @@
+{
+  "architecture": "V3-pro-fix: 32-leaf sparse tree (32 material leaves), main280+geo180, long-jump skip, top-1 leaf active; Pikafish static + style-balanced game data",
+  "totalParams": 4643648,
+  "activeHeadParams": 133960,
+  "baseHeadParams": 133222,
+  "longJumpParamsPerExpert": 738,
+  "activeTotalParams": 491256,
+  "activationLeverageTotalHead": 34.66443714541654,
+  "data": {
+    "file": "data/vpro_training_teacher.bin",
+    "totalRows": 3124948,
+    "originalRows": 781237,
+    "augmentation": "4x symmetry",
+    "trainRows": 2836988,
+    "valRowsOriginal": 71990,
+    "extraTeacher": "data/v3pro_extra_teacher_compact.bin",
+    "extraRows": 256000,
+    "gameTeacher": "data/v3flash_game_all.bin",
+    "gameRows": 66164
+  },
+  "labelWeights": {
+    "base": 0.35,
+    "strong": 0.55,
+    "extra": 0.55,
+    "game": 0.6
+  },
+  "planningLossWeight": 0.25,
+  "initBinary": "C:\\Users\\kevion\\Desktop\\\u8c61\u68cb\u535a\u5f08\\catchess-go\\weights\\sparse_tree_pro.bin",
+  "legacyValidationMae": 73.1294572353363,
+  "router": {
+    "pieceThresholds": [
+      10,
+      15,
+      20,
+      24,
+      27,
+      29,
+      30
+    ],
+    "subThresholds": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        7,
+        8,
+        9
+      ],
+      [
+        8,
+        10,
+        11
+      ],
+      [
+        10,
+        11,
+        12
+      ],
+      [
+        99,
+        99,
+        99
+      ],
+      [
+        99,
+        99,
+        99
+      ]
+    ],
+    "bucket6": "pawns<=8:0, pawns==9:1, pawns==10&major<=10:2, pawns==10&major>=11:3",
+    "bucket7": "major<=11:0, major12&pawns9:1, major12&pawns10&pieces31:2, major12&pawns10&pieces32:3",
+    "longJump": "sigmoid(gate_w\u00b7x + gate_b) * (skip_w\u00b7x + skip_b), x = 368-dim shared feature input",
+    "materialSplit": "leaf = leaf64*2 + (abs(side-relative material) >= 3 pawns; R9 C4 H4 A2 E2 P1)",
+    "styleBalance": {
+      "enabled": true,
+      "doubleRookWeight": 0.65,
+      "otherAttackWeight": 1.1
+    },
+    "trainCounts": [
+      62756,
+      121132,
+      132468,
+      33660,
+      112788,
+      84456,
+      112860,
+      42680,
+      131788,
+      98156,
+      115780,
+      59704,
+      116796,
+      96304,
+      122092,
+      64884,
+      28556,
+      196768,
+      145584,
+      45676,
+      37668,
+      149724,
+      84716,
+      79424,
+      123732,
+      50028,
+      35760,
+      2024,
+      28920,
+      186740,
+      2420,
+      130944
+    ],
+    "validationCounts": [
+      1549,
+      3136,
+      3550,
+      789,
+      2423,
+      1947,
+      3165,
+      1012,
+      2945,
+      2393,
+      2863,
+      1446,
+      2756,
+      2277,
+      3158,
+      1780,
+      745,
+      5087,
+      3924,
+      1172,
+      959,
+      3829,
+      2239,
+      2015,
+      3285,
+      1326,
+      951,
+      55,
+      758,
+      4903,
+      69,
+      3484
+    ]
+  },
+  "experts": [
+    {
+      "expert": 0,
+      "leave32": 0,
+      "bucket": 0,
+      "sub": 0,
+      "side": null,
+      "parent16": 0,
+      "trainRows": 62756,
+      "validationRows": 1549,
+      "initialMae": 25.20192265510559,
+      "bestMae": 21.739864349365234,
+      "elapsedSeconds": 8.01500000001397,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.015083427924443693,
+          "valMae": 23.72147887945175,
+          "valSubMae": 23.72147887945175,
+          "bestMae": 23.72147887945175
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.013342520263155593,
+          "valMae": 23.08482527732849,
+          "valSubMae": 23.08482527732849,
+          "bestMae": 23.08482527732849
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.012260453679653652,
+          "valMae": 22.579798102378845,
+          "valSubMae": 22.579798102378845,
+          "bestMae": 22.579798102378845
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.01152169847559622,
+          "valMae": 22.391848266124725,
+          "valSubMae": 22.391848266124725,
+          "bestMae": 22.391848266124725
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.010999069713494358,
+          "valMae": 22.167028486728668,
+          "valSubMae": 22.167028486728668,
+          "bestMae": 22.167028486728668
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.010690271642113872,
+          "valMae": 21.943001449108124,
+          "valSubMae": 21.943001449108124,
+          "bestMae": 21.943001449108124
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.010481775115134524,
+          "valMae": 21.739864349365234,
+          "valSubMae": 21.739864349365234,
+          "bestMae": 21.739864349365234
+        }
+      ]
+    },
+    {
+      "expert": 1,
+      "leave32": 1,
+      "bucket": 0,
+      "sub": 1,
+      "side": null,
+      "parent16": 0,
+      "trainRows": 121132,
+      "validationRows": 3136,
+      "initialMae": 30.60276210308075,
+      "bestMae": 30.34026026725769,
+      "elapsedSeconds": 10.844000000040978,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.025252433282069185,
+          "valMae": 32.13043212890625,
+          "valSubMae": 32.13043212890625,
+          "bestMae": 30.60276210308075
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.02384845503944565,
+          "valMae": 31.804755330085754,
+          "valSubMae": 31.804755330085754,
+          "bestMae": 30.60276210308075
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.0229564609895037,
+          "valMae": 31.729725003242493,
+          "valSubMae": 31.729725003242493,
+          "bestMae": 30.60276210308075
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.022261648142541,
+          "valMae": 31.207558512687683,
+          "valSubMae": 31.207558512687683,
+          "bestMae": 30.60276210308075
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.021631603192707353,
+          "valMae": 30.76251447200775,
+          "valSubMae": 30.76251447200775,
+          "bestMae": 30.60276210308075
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.02122480950007836,
+          "valMae": 30.864781141281128,
+          "valSubMae": 30.864781141281128,
+          "bestMae": 30.60276210308075
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.020945556722863606,
+          "valMae": 30.34026026725769,
+          "valSubMae": 30.34026026725769,
+          "bestMae": 30.34026026725769
+        }
+      ]
+    },
+    {
+      "expert": 2,
+      "leave32": 2,
+      "bucket": 0,
+      "sub": 2,
+      "side": null,
+      "parent16": 1,
+      "trainRows": 132468,
+      "validationRows": 3550,
+      "initialMae": 45.14182507991791,
+      "bestMae": 43.05958449840546,
+      "elapsedSeconds": 12.030999999959022,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.06562884230496122,
+          "valMae": 44.87719237804413,
+          "valSubMae": 44.87719237804413,
+          "bestMae": 44.87719237804413
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.05801941459478975,
+          "valMae": 44.68397796154022,
+          "valSubMae": 44.68397796154022,
+          "bestMae": 44.68397796154022
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.05535083857117867,
+          "valMae": 43.5357540845871,
+          "valSubMae": 43.5357540845871,
+          "bestMae": 43.5357540845871
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.053542533091136386,
+          "valMae": 43.05958449840546,
+          "valSubMae": 43.05958449840546,
+          "bestMae": 43.05958449840546
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.05226952319039779,
+          "valMae": 43.12189519405365,
+          "valSubMae": 43.12189519405365,
+          "bestMae": 43.05958449840546
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.05142503866583717,
+          "valMae": 43.343812227249146,
+          "valSubMae": 43.343812227249146,
+          "bestMae": 43.05958449840546
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.05096537039494839,
+          "valMae": 43.1362122297287,
+          "valSubMae": 43.1362122297287,
+          "bestMae": 43.05958449840546
+        }
+      ]
+    },
+    {
+      "expert": 3,
+      "leave32": 3,
+      "bucket": 0,
+      "sub": 3,
+      "side": null,
+      "parent16": 1,
+      "trainRows": 33660,
+      "validationRows": 789,
+      "initialMae": 114.17403221130371,
+      "bestMae": 112.02466487884521,
+      "elapsedSeconds": 3.187999999965541,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.24811623618006706,
+          "valMae": 116.82064533233643,
+          "valSubMae": 116.82064533233643,
+          "bestMae": 114.17403221130371
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.19301853999495505,
+          "valMae": 113.64914178848267,
+          "valSubMae": 113.64914178848267,
+          "bestMae": 113.64914178848267
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.1798164326697588,
+          "valMae": 113.34770917892456,
+          "valSubMae": 113.34770917892456,
+          "bestMae": 113.34770917892456
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.17169950418174268,
+          "valMae": 112.71164417266846,
+          "valSubMae": 112.71164417266846,
+          "bestMae": 112.71164417266846
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.16514480113983154,
+          "valMae": 112.02466487884521,
+          "valSubMae": 112.02466487884521,
+          "bestMae": 112.02466487884521
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.1621622297912836,
+          "valMae": 112.11235523223877,
+          "valSubMae": 112.11235523223877,
+          "bestMae": 112.02466487884521
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.1617108028382063,
+          "valMae": 112.1709942817688,
+          "valSubMae": 112.1709942817688,
+          "bestMae": 112.02466487884521
+        }
+      ]
+    },
+    {
+      "expert": 4,
+      "leave32": 4,
+      "bucket": 1,
+      "sub": 0,
+      "side": null,
+      "parent16": 2,
+      "trainRows": 112788,
+      "validationRows": 2423,
+      "initialMae": 71.91797494888306,
+      "bestMae": 70.11845111846924,
+      "elapsedSeconds": 10.46799999999348,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.08525927959098703,
+          "valMae": 71.08721137046814,
+          "valSubMae": 71.08721137046814,
+          "bestMae": 71.08721137046814
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.07719444010465865,
+          "valMae": 72.05033898353577,
+          "valSubMae": 72.05033898353577,
+          "bestMae": 71.08721137046814
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.07362678786000562,
+          "valMae": 71.63665890693665,
+          "valSubMae": 71.63665890693665,
+          "bestMae": 71.08721137046814
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.07109164665379221,
+          "valMae": 70.96975445747375,
+          "valSubMae": 70.96975445747375,
+          "bestMae": 70.96975445747375
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.06920416945857662,
+          "valMae": 70.4185426235199,
+          "valSubMae": 70.4185426235199,
+          "bestMae": 70.4185426235199
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.06796973426308897,
+          "valMae": 70.11845111846924,
+          "valSubMae": 70.11845111846924,
+          "bestMae": 70.11845111846924
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.06719632210239532,
+          "valMae": 70.18014788627625,
+          "valSubMae": 70.18014788627625,
+          "bestMae": 70.11845111846924
+        }
+      ]
+    },
+    {
+      "expert": 5,
+      "leave32": 5,
+      "bucket": 1,
+      "sub": 1,
+      "side": null,
+      "parent16": 2,
+      "trainRows": 84456,
+      "validationRows": 1947,
+      "initialMae": 109.26756858825684,
+      "bestMae": 109.26756858825684,
+      "elapsedSeconds": 8.954000000027008,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.16938086473628094,
+          "valMae": 111.29567623138428,
+          "valSubMae": 111.29567623138428,
+          "bestMae": 109.26756858825684
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.15082476225338484,
+          "valMae": 110.77003479003906,
+          "valSubMae": 110.77003479003906,
+          "bestMae": 109.26756858825684
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.14498436850936788,
+          "valMae": 110.84719896316528,
+          "valSubMae": 110.84719896316528,
+          "bestMae": 109.26756858825684
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.1408901261655908,
+          "valMae": 110.71745157241821,
+          "valSubMae": 110.71745157241821,
+          "bestMae": 109.26756858825684
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.13792780057380075,
+          "valMae": 110.18998622894287,
+          "valSubMae": 110.18998622894287,
+          "bestMae": 109.26756858825684
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.13599024673825816,
+          "valMae": 110.2776288986206,
+          "valSubMae": 110.2776288986206,
+          "bestMae": 109.26756858825684
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.13504268072153391,
+          "valMae": 110.20486354827881,
+          "valSubMae": 110.20486354827881,
+          "bestMae": 109.26756858825684
+        }
+      ]
+    },
+    {
+      "expert": 6,
+      "leave32": 6,
+      "bucket": 1,
+      "sub": 2,
+      "side": null,
+      "parent16": 3,
+      "trainRows": 112860,
+      "validationRows": 3165,
+      "initialMae": 91.55070781707764,
+      "bestMae": 88.64864706993103,
+      "elapsedSeconds": 11.234000000054948,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.16456229667099873,
+          "valMae": 90.8673346042633,
+          "valSubMae": 90.8673346042633,
+          "bestMae": 90.8673346042633
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.14237487755080527,
+          "valMae": 88.69600892066956,
+          "valSubMae": 88.69600892066956,
+          "bestMae": 88.69600892066956
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.13741797278093737,
+          "valMae": 89.13841247558594,
+          "valSubMae": 89.13841247558594,
+          "bestMae": 88.69600892066956
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.13518076534419096,
+          "valMae": 89.37647938728333,
+          "valSubMae": 89.37647938728333,
+          "bestMae": 88.69600892066956
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.13232481860837272,
+          "valMae": 88.97518515586853,
+          "valSubMae": 88.97518515586853,
+          "bestMae": 88.69600892066956
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.1314811958938606,
+          "valMae": 88.8318121433258,
+          "valSubMae": 88.8318121433258,
+          "bestMae": 88.69600892066956
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.13005315015713373,
+          "valMae": 88.64864706993103,
+          "valSubMae": 88.64864706993103,
+          "bestMae": 88.64864706993103
+        }
+      ]
+    },
+    {
+      "expert": 7,
+      "leave32": 7,
+      "bucket": 1,
+      "sub": 3,
+      "side": null,
+      "parent16": 3,
+      "trainRows": 42680,
+      "validationRows": 1012,
+      "initialMae": 142.78762340545654,
+      "bestMae": 141.02535247802734,
+      "elapsedSeconds": 4.608999999938533,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.2979077194251266,
+          "valMae": 147.87976741790771,
+          "valSubMae": 147.87976741790771,
+          "bestMae": 142.78762340545654
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.2468013339767269,
+          "valMae": 143.46463680267334,
+          "valSubMae": 143.46463680267334,
+          "bestMae": 142.78762340545654
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.23190761605898538,
+          "valMae": 141.62849187850952,
+          "valSubMae": 141.62849187850952,
+          "bestMae": 141.62849187850952
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.22400365448465534,
+          "valMae": 141.02535247802734,
+          "valSubMae": 141.02535247802734,
+          "bestMae": 141.02535247802734
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.21790265394192115,
+          "valMae": 141.81853532791138,
+          "valSubMae": 141.81853532791138,
+          "bestMae": 141.02535247802734
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.2161786605914434,
+          "valMae": 141.51304960250854,
+          "valSubMae": 141.51304960250854,
+          "bestMae": 141.02535247802734
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.21570508152830833,
+          "valMae": 141.5988564491272,
+          "valSubMae": 141.5988564491272,
+          "bestMae": 141.02535247802734
+        }
+      ]
+    },
+    {
+      "expert": 8,
+      "leave32": 8,
+      "bucket": 2,
+      "sub": 0,
+      "side": null,
+      "parent16": 4,
+      "trainRows": 131788,
+      "validationRows": 2945,
+      "initialMae": 87.17257976531982,
+      "bestMae": 87.13377118110657,
+      "elapsedSeconds": 12.797000000020489,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.11617024434316489,
+          "valMae": 88.37756514549255,
+          "valSubMae": 88.37756514549255,
+          "bestMae": 87.17257976531982
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.10091692550728719,
+          "valMae": 87.46773600578308,
+          "valSubMae": 87.46773600578308,
+          "bestMae": 87.17257976531982
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.09791292896908191,
+          "valMae": 88.20052742958069,
+          "valSubMae": 88.20052742958069,
+          "bestMae": 87.17257976531982
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.09534965543490317,
+          "valMae": 87.2668206691742,
+          "valSubMae": 87.2668206691742,
+          "bestMae": 87.17257976531982
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.09340293138908844,
+          "valMae": 87.14426159858704,
+          "valSubMae": 87.14426159858704,
+          "bestMae": 87.14426159858704
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.09228079365048972,
+          "valMae": 87.61763572692871,
+          "valSubMae": 87.61763572692871,
+          "bestMae": 87.14426159858704
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.09185892229692803,
+          "valMae": 87.13377118110657,
+          "valSubMae": 87.13377118110657,
+          "bestMae": 87.13377118110657
+        }
+      ]
+    },
+    {
+      "expert": 9,
+      "leave32": 9,
+      "bucket": 2,
+      "sub": 1,
+      "side": null,
+      "parent16": 4,
+      "trainRows": 98156,
+      "validationRows": 2393,
+      "initialMae": 103.44014167785645,
+      "bestMae": 102.46473550796509,
+      "elapsedSeconds": 9.781000000075437,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.17450783867388964,
+          "valMae": 106.45396709442139,
+          "valSubMae": 106.45396709442139,
+          "bestMae": 103.44014167785645
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.1482549959660641,
+          "valMae": 104.34880256652832,
+          "valSubMae": 104.34880256652832,
+          "bestMae": 103.44014167785645
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.1429811781272292,
+          "valMae": 102.75728702545166,
+          "valSubMae": 102.75728702545166,
+          "bestMae": 102.75728702545166
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.1399348899056869,
+          "valMae": 102.66149044036865,
+          "valSubMae": 102.66149044036865,
+          "bestMae": 102.66149044036865
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.13776637666991778,
+          "valMae": 102.92049646377563,
+          "valSubMae": 102.92049646377563,
+          "bestMae": 102.66149044036865
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.1364774794450828,
+          "valMae": 102.51537561416626,
+          "valSubMae": 102.51537561416626,
+          "bestMae": 102.51537561416626
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.13548431545495987,
+          "valMae": 102.46473550796509,
+          "valSubMae": 102.46473550796509,
+          "bestMae": 102.46473550796509
+        }
+      ]
+    },
+    {
+      "expert": 10,
+      "leave32": 10,
+      "bucket": 2,
+      "sub": 2,
+      "side": null,
+      "parent16": 5,
+      "trainRows": 115780,
+      "validationRows": 2863,
+      "initialMae": 111.17218732833862,
+      "bestMae": 111.01895570755005,
+      "elapsedSeconds": 11.843999999924563,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.18536505114231536,
+          "valMae": 115.58374166488647,
+          "valSubMae": 115.58374166488647,
+          "bestMae": 111.17218732833862
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.15800607215557524,
+          "valMae": 112.48890161514282,
+          "valSubMae": 112.48890161514282,
+          "bestMae": 111.17218732833862
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.15288425587228874,
+          "valMae": 112.76761293411255,
+          "valSubMae": 112.76761293411255,
+          "bestMae": 111.17218732833862
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.14975876728100562,
+          "valMae": 111.98970079421997,
+          "valSubMae": 111.98970079421997,
+          "bestMae": 111.17218732833862
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.14769006309224597,
+          "valMae": 111.2855076789856,
+          "valSubMae": 111.2855076789856,
+          "bestMae": 111.17218732833862
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.14621658078325328,
+          "valMae": 111.34377717971802,
+          "valSubMae": 111.34377717971802,
+          "bestMae": 111.17218732833862
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.14538965780121177,
+          "valMae": 111.01895570755005,
+          "valSubMae": 111.01895570755005,
+          "bestMae": 111.01895570755005
+        }
+      ]
+    },
+    {
+      "expert": 11,
+      "leave32": 11,
+      "bucket": 2,
+      "sub": 3,
+      "side": null,
+      "parent16": 5,
+      "trainRows": 59704,
+      "validationRows": 1446,
+      "initialMae": 156.1190128326416,
+      "bestMae": 156.1190128326416,
+      "elapsedSeconds": 6.078000000095926,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.28508212763658713,
+          "valMae": 162.87505626678467,
+          "valSubMae": 162.87505626678467,
+          "bestMae": 156.1190128326416
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.2206293799927537,
+          "valMae": 159.10446643829346,
+          "valSubMae": 159.10446643829346,
+          "bestMae": 156.1190128326416
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.20869416040433963,
+          "valMae": 156.36131763458252,
+          "valSubMae": 156.36131763458252,
+          "bestMae": 156.1190128326416
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.20305572534111185,
+          "valMae": 156.65504932403564,
+          "valSubMae": 156.65504932403564,
+          "bestMae": 156.1190128326416
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.19925454762619985,
+          "valMae": 156.9762945175171,
+          "valSubMae": 156.9762945175171,
+          "bestMae": 156.1190128326416
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.19702617551239443,
+          "valMae": 157.3487639427185,
+          "valSubMae": 157.3487639427185,
+          "bestMae": 156.1190128326416
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.19575906072703886,
+          "valMae": 157.24873542785645,
+          "valSubMae": 157.24873542785645,
+          "bestMae": 156.1190128326416
+        }
+      ]
+    },
+    {
+      "expert": 12,
+      "leave32": 12,
+      "bucket": 3,
+      "sub": 0,
+      "side": null,
+      "parent16": 6,
+      "trainRows": 116796,
+      "validationRows": 2756,
+      "initialMae": 77.62015461921692,
+      "bestMae": 76.61566734313965,
+      "elapsedSeconds": 11.046999999904074,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.09734846485348848,
+          "valMae": 78.6372184753418,
+          "valSubMae": 78.6372184753418,
+          "bestMae": 77.62015461921692
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.07984098539902613,
+          "valMae": 77.51994729042053,
+          "valSubMae": 77.51994729042053,
+          "bestMae": 77.51994729042053
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.07650007998140959,
+          "valMae": 77.72577404975891,
+          "valSubMae": 77.72577404975891,
+          "bestMae": 77.51994729042053
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.07444650378937905,
+          "valMae": 76.61566734313965,
+          "valSubMae": 76.61566734313965,
+          "bestMae": 76.61566734313965
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.07292892715105644,
+          "valMae": 77.23365426063538,
+          "valSubMae": 77.23365426063538,
+          "bestMae": 76.61566734313965
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.07231507673859597,
+          "valMae": 77.08853483200073,
+          "valSubMae": 77.08853483200073,
+          "bestMae": 76.61566734313965
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.0717940010703527,
+          "valMae": 76.62949562072754,
+          "valSubMae": 76.62949562072754,
+          "bestMae": 76.61566734313965
+        }
+      ]
+    },
+    {
+      "expert": 13,
+      "leave32": 13,
+      "bucket": 3,
+      "sub": 1,
+      "side": null,
+      "parent16": 6,
+      "trainRows": 96304,
+      "validationRows": 2277,
+      "initialMae": 80.39748668670654,
+      "bestMae": 80.39748668670654,
+      "elapsedSeconds": 9.0,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.14393953013199348,
+          "valMae": 87.59220838546753,
+          "valSubMae": 87.59220838546753,
+          "bestMae": 80.39748668670654
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.11870064545008871,
+          "valMae": 84.30342674255371,
+          "valSubMae": 84.30342674255371,
+          "bestMae": 80.39748668670654
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.11251413187494984,
+          "valMae": 81.81509971618652,
+          "valSubMae": 81.81509971618652,
+          "bestMae": 80.39748668670654
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.10983708288727535,
+          "valMae": 81.17019534111023,
+          "valSubMae": 81.17019534111023,
+          "bestMae": 80.39748668670654
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.1088205294476615,
+          "valMae": 82.56447911262512,
+          "valSubMae": 82.56447911262512,
+          "bestMae": 80.39748668670654
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.10787611668584524,
+          "valMae": 81.7397952079773,
+          "valSubMae": 81.7397952079773,
+          "bestMae": 80.39748668670654
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.10734140114099891,
+          "valMae": 81.40802383422852,
+          "valSubMae": 81.40802383422852,
+          "bestMae": 80.39748668670654
+        }
+      ]
+    },
+    {
+      "expert": 14,
+      "leave32": 14,
+      "bucket": 3,
+      "sub": 2,
+      "side": null,
+      "parent16": 7,
+      "trainRows": 122092,
+      "validationRows": 3158,
+      "initialMae": 105.5076003074646,
+      "bestMae": 104.16631698608398,
+      "elapsedSeconds": 11.75,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.14453060028777606,
+          "valMae": 108.57489109039307,
+          "valSubMae": 108.57489109039307,
+          "bestMae": 105.5076003074646
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.12471617380346077,
+          "valMae": 105.36025762557983,
+          "valSubMae": 105.36025762557983,
+          "bestMae": 105.36025762557983
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.12153929175026175,
+          "valMae": 104.17026281356812,
+          "valSubMae": 104.17026281356812,
+          "bestMae": 104.17026281356812
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.11953534299264783,
+          "valMae": 104.16631698608398,
+          "valSubMae": 104.16631698608398,
+          "bestMae": 104.16631698608398
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.11818584546014882,
+          "valMae": 105.27946949005127,
+          "valSubMae": 105.27946949005127,
+          "bestMae": 104.16631698608398
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.11724930494159892,
+          "valMae": 104.72923517227173,
+          "valSubMae": 104.72923517227173,
+          "bestMae": 104.16631698608398
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.11667889567173045,
+          "valMae": 104.34879064559937,
+          "valSubMae": 104.34879064559937,
+          "bestMae": 104.16631698608398
+        }
+      ]
+    },
+    {
+      "expert": 15,
+      "leave32": 15,
+      "bucket": 3,
+      "sub": 3,
+      "side": null,
+      "parent16": 7,
+      "trainRows": 64884,
+      "validationRows": 1780,
+      "initialMae": 114.15178775787354,
+      "bestMae": 113.82805109024048,
+      "elapsedSeconds": 6.188000000081956,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.19015788296858468,
+          "valMae": 119.51136589050293,
+          "valSubMae": 119.51136589050293,
+          "bestMae": 114.15178775787354
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.1611800531546275,
+          "valMae": 115.40343761444092,
+          "valSubMae": 115.40343761444092,
+          "bestMae": 114.15178775787354
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.15404498606920242,
+          "valMae": 114.24208879470825,
+          "valSubMae": 114.24208879470825,
+          "bestMae": 114.15178775787354
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.1508168962597847,
+          "valMae": 114.58091735839844,
+          "valSubMae": 114.58091735839844,
+          "bestMae": 114.15178775787354
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.14875432113806406,
+          "valMae": 114.4055724143982,
+          "valSubMae": 114.4055724143982,
+          "bestMae": 114.15178775787354
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.1471423136194547,
+          "valMae": 114.05977010726929,
+          "valSubMae": 114.05977010726929,
+          "bestMae": 114.05977010726929
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.14635025451580683,
+          "valMae": 113.82805109024048,
+          "valSubMae": 113.82805109024048,
+          "bestMae": 113.82805109024048
+        }
+      ]
+    },
+    {
+      "expert": 16,
+      "leave32": 16,
+      "bucket": 4,
+      "sub": 0,
+      "side": null,
+      "parent16": 8,
+      "trainRows": 28556,
+      "validationRows": 745,
+      "initialMae": 51.75971984863281,
+      "bestMae": 51.36135816574097,
+      "elapsedSeconds": 2.875,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.06829170804590948,
+          "valMae": 53.82193922996521,
+          "valSubMae": 53.82193922996521,
+          "bestMae": 51.75971984863281
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.055903848380811756,
+          "valMae": 54.7130823135376,
+          "valSubMae": 54.7130823135376,
+          "bestMae": 51.75971984863281
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.04547863778087401,
+          "valMae": 55.075603723526,
+          "valSubMae": 55.075603723526,
+          "bestMae": 51.75971984863281
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.03950182991402765,
+          "valMae": 52.75164246559143,
+          "valSubMae": 52.75164246559143,
+          "bestMae": 51.75971984863281
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.03756948584510434,
+          "valMae": 51.93911790847778,
+          "valSubMae": 51.93911790847778,
+          "bestMae": 51.75971984863281
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.036389591052166874,
+          "valMae": 52.05674171447754,
+          "valSubMae": 52.05674171447754,
+          "bestMae": 51.75971984863281
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.035795926927558834,
+          "valMae": 51.36135816574097,
+          "valSubMae": 51.36135816574097,
+          "bestMae": 51.36135816574097
+        }
+      ]
+    },
+    {
+      "expert": 17,
+      "leave32": 17,
+      "bucket": 4,
+      "sub": 1,
+      "side": null,
+      "parent16": 8,
+      "trainRows": 196768,
+      "validationRows": 5087,
+      "initialMae": 68.93739104270935,
+      "bestMae": 68.93739104270935,
+      "elapsedSeconds": 18.5,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.0740369260486848,
+          "valMae": 69.73634362220764,
+          "valSubMae": 69.73634362220764,
+          "bestMae": 68.93739104270935
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.0676263274958814,
+          "valMae": 69.34475898742676,
+          "valSubMae": 69.34475898742676,
+          "bestMae": 68.93739104270935
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.0664185830479804,
+          "valMae": 69.90443468093872,
+          "valSubMae": 69.90443468093872,
+          "bestMae": 68.93739104270935
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.06526589284668553,
+          "valMae": 69.02858018875122,
+          "valSubMae": 69.02858018875122,
+          "bestMae": 68.93739104270935
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.06483473637545446,
+          "valMae": 69.0803050994873,
+          "valSubMae": 69.0803050994873,
+          "bestMae": 68.93739104270935
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.06380110904398673,
+          "valMae": 69.2203164100647,
+          "valSubMae": 69.2203164100647,
+          "bestMae": 68.93739104270935
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.06348410782070374,
+          "valMae": 69.36221718788147,
+          "valSubMae": 69.36221718788147,
+          "bestMae": 68.93739104270935
+        }
+      ]
+    },
+    {
+      "expert": 18,
+      "leave32": 18,
+      "bucket": 4,
+      "sub": 2,
+      "side": null,
+      "parent16": 9,
+      "trainRows": 145584,
+      "validationRows": 3924,
+      "initialMae": 80.76226711273193,
+      "bestMae": 79.78123426437378,
+      "elapsedSeconds": 14.515999999945052,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.09188530186873785,
+          "valMae": 82.12881684303284,
+          "valSubMae": 82.12881684303284,
+          "bestMae": 80.76226711273193
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.08466181020188776,
+          "valMae": 81.0167133808136,
+          "valSubMae": 81.0167133808136,
+          "bestMae": 80.76226711273193
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.08233410041339649,
+          "valMae": 81.00926876068115,
+          "valSubMae": 81.00926876068115,
+          "bestMae": 80.76226711273193
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.08077625689669425,
+          "valMae": 80.34631609916687,
+          "valSubMae": 80.34631609916687,
+          "bestMae": 80.34631609916687
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.07964834117371103,
+          "valMae": 80.0422728061676,
+          "valSubMae": 80.0422728061676,
+          "bestMae": 80.0422728061676
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.0787343926588941,
+          "valMae": 79.7907829284668,
+          "valSubMae": 79.7907829284668,
+          "bestMae": 79.7907829284668
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.0783568513782128,
+          "valMae": 79.78123426437378,
+          "valSubMae": 79.78123426437378,
+          "bestMae": 79.78123426437378
+        }
+      ]
+    },
+    {
+      "expert": 19,
+      "leave32": 19,
+      "bucket": 4,
+      "sub": 3,
+      "side": null,
+      "parent16": 9,
+      "trainRows": 45676,
+      "validationRows": 1172,
+      "initialMae": 89.8908793926239,
+      "bestMae": 88.4307324886322,
+      "elapsedSeconds": 5.047000000020489,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.11108565754165836,
+          "valMae": 89.54959511756897,
+          "valSubMae": 89.54959511756897,
+          "bestMae": 89.54959511756897
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.10159064580996831,
+          "valMae": 89.40784931182861,
+          "valSubMae": 89.40784931182861,
+          "bestMae": 89.40784931182861
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.09828515350818634,
+          "valMae": 88.4307324886322,
+          "valSubMae": 88.4307324886322,
+          "bestMae": 88.4307324886322
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.0954417827374795,
+          "valMae": 89.23848271369934,
+          "valSubMae": 89.23848271369934,
+          "bestMae": 88.4307324886322
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.09262145938826542,
+          "valMae": 89.06928300857544,
+          "valSubMae": 89.06928300857544,
+          "bestMae": 88.4307324886322
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.09022591675759531,
+          "valMae": 89.04081583023071,
+          "valSubMae": 89.04081583023071,
+          "bestMae": 88.4307324886322
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.08944523498854216,
+          "valMae": 89.28921818733215,
+          "valSubMae": 89.28921818733215,
+          "bestMae": 88.4307324886322
+        }
+      ]
+    },
+    {
+      "expert": 20,
+      "leave32": 20,
+      "bucket": 5,
+      "sub": 0,
+      "side": null,
+      "parent16": 10,
+      "trainRows": 37668,
+      "validationRows": 959,
+      "initialMae": 47.62195646762848,
+      "bestMae": 45.77528238296509,
+      "elapsedSeconds": 3.562000000034459,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.03138839754347618,
+          "valMae": 47.441452741622925,
+          "valSubMae": 47.441452741622925,
+          "bestMae": 47.441452741622925
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.029368806725893266,
+          "valMae": 46.285271644592285,
+          "valSubMae": 46.285271644592285,
+          "bestMae": 46.285271644592285
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.02805454847522271,
+          "valMae": 46.262362599372864,
+          "valSubMae": 46.262362599372864,
+          "bestMae": 46.262362599372864
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.02699833568663169,
+          "valMae": 46.965330839157104,
+          "valSubMae": 46.965330839157104,
+          "bestMae": 46.262362599372864
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.026196254130739432,
+          "valMae": 46.39633595943451,
+          "valSubMae": 46.39633595943451,
+          "bestMae": 46.262362599372864
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.025737312885049064,
+          "valMae": 45.77528238296509,
+          "valSubMae": 45.77528238296509,
+          "bestMae": 45.77528238296509
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.025387241051365167,
+          "valMae": 45.85472047328949,
+          "valSubMae": 45.85472047328949,
+          "bestMae": 45.77528238296509
+        }
+      ]
+    },
+    {
+      "expert": 21,
+      "leave32": 21,
+      "bucket": 5,
+      "sub": 1,
+      "side": null,
+      "parent16": 10,
+      "trainRows": 149724,
+      "validationRows": 3829,
+      "initialMae": 50.475871562957764,
+      "bestMae": 50.350695848464966,
+      "elapsedSeconds": 16.10999999998603,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.04393031856519465,
+          "valMae": 51.15019083023071,
+          "valSubMae": 51.15019083023071,
+          "bestMae": 50.475871562957764
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.04076426674073898,
+          "valMae": 50.936245918273926,
+          "valSubMae": 50.936245918273926,
+          "bestMae": 50.475871562957764
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.039766944019320585,
+          "valMae": 50.87589621543884,
+          "valSubMae": 50.87589621543884,
+          "bestMae": 50.475871562957764
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.03924506273328888,
+          "valMae": 50.97161531448364,
+          "valSubMae": 50.97161531448364,
+          "bestMae": 50.475871562957764
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.03868007709659775,
+          "valMae": 50.413310527801514,
+          "valSubMae": 50.413310527801514,
+          "bestMae": 50.413310527801514
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.03826798587713553,
+          "valMae": 50.350695848464966,
+          "valSubMae": 50.350695848464966,
+          "bestMae": 50.350695848464966
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.038085565144508525,
+          "valMae": 50.585269927978516,
+          "valSubMae": 50.585269927978516,
+          "bestMae": 50.350695848464966
+        }
+      ]
+    },
+    {
+      "expert": 22,
+      "leave32": 22,
+      "bucket": 5,
+      "sub": 2,
+      "side": null,
+      "parent16": 11,
+      "trainRows": 84716,
+      "validationRows": 2239,
+      "initialMae": 63.5240375995636,
+      "bestMae": 62.83336281776428,
+      "elapsedSeconds": 8.359000000054948,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.06215648581697182,
+          "valMae": 63.30329775810242,
+          "valSubMae": 63.30329775810242,
+          "bestMae": 63.30329775810242
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.05866560733623125,
+          "valMae": 63.296765089035034,
+          "valSubMae": 63.296765089035034,
+          "bestMae": 63.296765089035034
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.05586264045401053,
+          "valMae": 63.47082853317261,
+          "valSubMae": 63.47082853317261,
+          "bestMae": 63.296765089035034
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.05422249377112497,
+          "valMae": 62.83336281776428,
+          "valSubMae": 62.83336281776428,
+          "bestMae": 62.83336281776428
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.05346919782459736,
+          "valMae": 63.059717416763306,
+          "valSubMae": 63.059717416763306,
+          "bestMae": 62.83336281776428
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.05326188707046888,
+          "valMae": 63.113123178482056,
+          "valSubMae": 63.113123178482056,
+          "bestMae": 62.83336281776428
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.05280747929249297,
+          "valMae": 62.96263337135315,
+          "valSubMae": 62.96263337135315,
+          "bestMae": 62.83336281776428
+        }
+      ]
+    },
+    {
+      "expert": 23,
+      "leave32": 23,
+      "bucket": 5,
+      "sub": 3,
+      "side": null,
+      "parent16": 11,
+      "trainRows": 79424,
+      "validationRows": 2015,
+      "initialMae": 66.93599224090576,
+      "bestMae": 66.00079536437988,
+      "elapsedSeconds": 8.280999999959022,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.06123957016516006,
+          "valMae": 66.8659508228302,
+          "valSubMae": 66.8659508228302,
+          "bestMae": 66.8659508228302
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.05935195893391795,
+          "valMae": 66.31262302398682,
+          "valSubMae": 66.31262302398682,
+          "bestMae": 66.31262302398682
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.058044201726543496,
+          "valMae": 66.39896035194397,
+          "valSubMae": 66.39896035194397,
+          "bestMae": 66.31262302398682
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.05682967337726177,
+          "valMae": 66.00079536437988,
+          "valSubMae": 66.00079536437988,
+          "bestMae": 66.00079536437988
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.05585803070116317,
+          "valMae": 66.22396111488342,
+          "valSubMae": 66.22396111488342,
+          "bestMae": 66.00079536437988
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.05524142381959948,
+          "valMae": 66.30806922912598,
+          "valSubMae": 66.30806922912598,
+          "bestMae": 66.00079536437988
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.05488911596522934,
+          "valMae": 66.09944701194763,
+          "valSubMae": 66.09944701194763,
+          "bestMae": 66.00079536437988
+        }
+      ]
+    },
+    {
+      "expert": 24,
+      "leave32": 24,
+      "bucket": 6,
+      "sub": 0,
+      "side": null,
+      "parent16": 12,
+      "trainRows": 123732,
+      "validationRows": 3285,
+      "initialMae": 48.60913157463074,
+      "bestMae": 48.47481548786163,
+      "elapsedSeconds": 12.75,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.03679995304112559,
+          "valMae": 49.32105541229248,
+          "valSubMae": 49.32105541229248,
+          "bestMae": 48.60913157463074
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.03618972925052269,
+          "valMae": 48.63280653953552,
+          "valSubMae": 48.63280653953552,
+          "bestMae": 48.60913157463074
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.035791026247637484,
+          "valMae": 48.81212115287781,
+          "valSubMae": 48.81212115287781,
+          "bestMae": 48.60913157463074
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.03534287083616008,
+          "valMae": 48.827266693115234,
+          "valSubMae": 48.827266693115234,
+          "bestMae": 48.60913157463074
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.035030982443201006,
+          "valMae": 48.567160964012146,
+          "valSubMae": 48.567160964012146,
+          "bestMae": 48.567160964012146
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.034760344467723546,
+          "valMae": 48.47481548786163,
+          "valSubMae": 48.47481548786163,
+          "bestMae": 48.47481548786163
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.03457337513621619,
+          "valMae": 48.55882227420807,
+          "valSubMae": 48.55882227420807,
+          "bestMae": 48.47481548786163
+        }
+      ]
+    },
+    {
+      "expert": 25,
+      "leave32": 25,
+      "bucket": 6,
+      "sub": 1,
+      "side": null,
+      "parent16": 13,
+      "trainRows": 50028,
+      "validationRows": 1326,
+      "initialMae": 44.52287256717682,
+      "bestMae": 43.896567821502686,
+      "elapsedSeconds": 4.859000000054948,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.03778101528450003,
+          "valMae": 44.30028796195984,
+          "valSubMae": 44.30028796195984,
+          "bestMae": 44.30028796195984
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.03589733466857447,
+          "valMae": 44.06776428222656,
+          "valSubMae": 44.06776428222656,
+          "bestMae": 44.06776428222656
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.035304496275647634,
+          "valMae": 44.12214756011963,
+          "valSubMae": 44.12214756011963,
+          "bestMae": 44.06776428222656
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.033789216944912694,
+          "valMae": 44.3551629781723,
+          "valSubMae": 44.3551629781723,
+          "bestMae": 44.06776428222656
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.03297080524828074,
+          "valMae": 43.896567821502686,
+          "valSubMae": 43.896567821502686,
+          "bestMae": 43.896567821502686
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.03227922306308206,
+          "valMae": 43.957555294036865,
+          "valSubMae": 43.957555294036865,
+          "bestMae": 43.896567821502686
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.031857438315198106,
+          "valMae": 43.90174150466919,
+          "valSubMae": 43.90174150466919,
+          "bestMae": 43.896567821502686
+        }
+      ]
+    },
+    {
+      "expert": 26,
+      "leave32": 26,
+      "bucket": 6,
+      "sub": 2,
+      "side": null,
+      "parent16": 13,
+      "trainRows": 35760,
+      "validationRows": 951,
+      "initialMae": 44.473665952682495,
+      "bestMae": 34.22119617462158,
+      "elapsedSeconds": 3.594000000040978,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.022230249328108933,
+          "valMae": 38.1741464138031,
+          "valSubMae": 38.1741464138031,
+          "bestMae": 38.1741464138031
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.017103260191969383,
+          "valMae": 35.0366473197937,
+          "valSubMae": 35.0366473197937,
+          "bestMae": 35.0366473197937
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.016269305267204076,
+          "valMae": 35.79816222190857,
+          "valSubMae": 35.79816222190857,
+          "bestMae": 35.0366473197937
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.015657042750181295,
+          "valMae": 35.14048457145691,
+          "valSubMae": 35.14048457145691,
+          "bestMae": 35.0366473197937
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.015259458086429497,
+          "valMae": 34.29974913597107,
+          "valSubMae": 34.29974913597107,
+          "bestMae": 34.29974913597107
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.014892957483728727,
+          "valMae": 34.22119617462158,
+          "valSubMae": 34.22119617462158,
+          "bestMae": 34.22119617462158
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.015012409108189436,
+          "valMae": 34.26041603088379,
+          "valSubMae": 34.26041603088379,
+          "bestMae": 34.22119617462158
+        }
+      ]
+    },
+    {
+      "expert": 27,
+      "leave32": 27,
+      "bucket": 6,
+      "sub": 3,
+      "side": null,
+      "parent16": 13,
+      "trainRows": 2024,
+      "validationRows": 55,
+      "initialMae": 56.87137246131897,
+      "bestMae": 56.853657960891724,
+      "elapsedSeconds": 0.26599999994505197,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.15671439717213312,
+          "valMae": 56.853657960891724,
+          "valSubMae": 56.853657960891724,
+          "bestMae": 56.853657960891724
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.1277406414349874,
+          "valMae": 61.98925971984863,
+          "valSubMae": 61.98925971984863,
+          "bestMae": 56.853657960891724
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.12476168324549992,
+          "valMae": 63.913869857788086,
+          "valSubMae": 63.913869857788086,
+          "bestMae": 56.853657960891724
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.1455280433098475,
+          "valMae": 61.344289779663086,
+          "valSubMae": 61.344289779663086,
+          "bestMae": 56.853657960891724
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.10582511126995087,
+          "valMae": 62.392157316207886,
+          "valSubMae": 62.392157316207886,
+          "bestMae": 56.853657960891724
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.1050506979227066,
+          "valMae": 63.714051246643066,
+          "valSubMae": 63.714051246643066,
+          "bestMae": 56.853657960891724
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.11671245594819386,
+          "valMae": 64.06245827674866,
+          "valSubMae": 64.06245827674866,
+          "bestMae": 56.853657960891724
+        }
+      ]
+    },
+    {
+      "expert": 28,
+      "leave32": 28,
+      "bucket": 7,
+      "sub": 0,
+      "side": null,
+      "parent16": 15,
+      "trainRows": 28920,
+      "validationRows": 758,
+      "initialMae": 40.335750579833984,
+      "bestMae": 25.732475519180298,
+      "elapsedSeconds": 3.14000000001397,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.02320730705456487,
+          "valMae": 31.65459930896759,
+          "valSubMae": 31.65459930896759,
+          "bestMae": 31.65459930896759
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.017896031960844994,
+          "valMae": 28.949183225631714,
+          "valSubMae": 28.949183225631714,
+          "bestMae": 28.949183225631714
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.015642057269297797,
+          "valMae": 27.29203999042511,
+          "valSubMae": 27.29203999042511,
+          "bestMae": 27.29203999042511
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.014337664726993134,
+          "valMae": 27.517297863960266,
+          "valSubMae": 27.517297863960266,
+          "bestMae": 27.29203999042511
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.013856006721998083,
+          "valMae": 26.017922163009644,
+          "valSubMae": 26.017922163009644,
+          "bestMae": 26.017922163009644
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.013280513856945366,
+          "valMae": 25.91404914855957,
+          "valSubMae": 25.91404914855957,
+          "bestMae": 25.91404914855957
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.012851385399699211,
+          "valMae": 25.732475519180298,
+          "valSubMae": 25.732475519180298,
+          "bestMae": 25.732475519180298
+        }
+      ]
+    },
+    {
+      "expert": 29,
+      "leave32": 29,
+      "bucket": 7,
+      "sub": 1,
+      "side": null,
+      "parent16": 14,
+      "trainRows": 186740,
+      "validationRows": 4903,
+      "initialMae": 45.929887890815735,
+      "bestMae": 40.16924500465393,
+      "elapsedSeconds": 16.75,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.027315195252905128,
+          "valMae": 41.95009171962738,
+          "valSubMae": 41.95009171962738,
+          "bestMae": 41.95009171962738
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.025496185528206042,
+          "valMae": 41.15500450134277,
+          "valSubMae": 41.15500450134277,
+          "bestMae": 41.15500450134277
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.024464186189360308,
+          "valMae": 40.758880972862244,
+          "valSubMae": 40.758880972862244,
+          "bestMae": 40.758880972862244
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.023837170813008735,
+          "valMae": 40.4268354177475,
+          "valSubMae": 40.4268354177475,
+          "bestMae": 40.4268354177475
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.023414061053610238,
+          "valMae": 40.420183539390564,
+          "valSubMae": 40.420183539390564,
+          "bestMae": 40.420183539390564
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.023110931627248806,
+          "valMae": 40.24447500705719,
+          "valSubMae": 40.24447500705719,
+          "bestMae": 40.24447500705719
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.022927020243852517,
+          "valMae": 40.16924500465393,
+          "valSubMae": 40.16924500465393,
+          "bestMae": 40.16924500465393
+        }
+      ]
+    },
+    {
+      "expert": 30,
+      "leave32": 30,
+      "bucket": 7,
+      "sub": 2,
+      "side": null,
+      "parent16": 15,
+      "trainRows": 2420,
+      "validationRows": 69,
+      "initialMae": 56.74334764480591,
+      "bestMae": 56.74334764480591,
+      "elapsedSeconds": 0.23499999998603016,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.08533613632122676,
+          "valMae": 58.52453112602234,
+          "valSubMae": 58.52453112602234,
+          "bestMae": 56.74334764480591
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.0749328260620435,
+          "valMae": 58.48227143287659,
+          "valSubMae": 58.48227143287659,
+          "bestMae": 56.74334764480591
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.07255861659844716,
+          "valMae": 56.780415773391724,
+          "valSubMae": 56.780415773391724,
+          "bestMae": 56.74334764480591
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.07105651870369911,
+          "valMae": 57.51781463623047,
+          "valSubMae": 57.51781463623047,
+          "bestMae": 56.74334764480591
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.06107759848237038,
+          "valMae": 57.74925351142883,
+          "valSubMae": 57.74925351142883,
+          "bestMae": 56.74334764480591
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.061898733178774513,
+          "valMae": 57.304757833480835,
+          "valSubMae": 57.304757833480835,
+          "bestMae": 56.74334764480591
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.05886689635614554,
+          "valMae": 57.24998712539673,
+          "valSubMae": 57.24998712539673,
+          "bestMae": 56.74334764480591
+        }
+      ]
+    },
+    {
+      "expert": 31,
+      "leave32": 31,
+      "bucket": 7,
+      "sub": 3,
+      "side": null,
+      "parent16": 15,
+      "trainRows": 130944,
+      "validationRows": 3484,
+      "initialMae": 25.072380900382996,
+      "bestMae": 24.718239903450012,
+      "elapsedSeconds": 11.5,
+      "history": [
+        {
+          "epoch": 1,
+          "trainLoss": 0.012060651057508103,
+          "valMae": 25.290295481681824,
+          "valSubMae": 25.290295481681824,
+          "bestMae": 25.072380900382996
+        },
+        {
+          "epoch": 2,
+          "trainLoss": 0.011066014004885688,
+          "valMae": 26.1546790599823,
+          "valSubMae": 26.1546790599823,
+          "bestMae": 25.072380900382996
+        },
+        {
+          "epoch": 3,
+          "trainLoss": 0.010484682594592025,
+          "valMae": 26.934361457824707,
+          "valSubMae": 26.934361457824707,
+          "bestMae": 25.072380900382996
+        },
+        {
+          "epoch": 4,
+          "trainLoss": 0.01037983609861586,
+          "valMae": 24.912306666374207,
+          "valSubMae": 24.912306666374207,
+          "bestMae": 24.912306666374207
+        },
+        {
+          "epoch": 5,
+          "trainLoss": 0.010157028400851774,
+          "valMae": 24.875228106975555,
+          "valSubMae": 24.875228106975555,
+          "bestMae": 24.875228106975555
+        },
+        {
+          "epoch": 6,
+          "trainLoss": 0.010107265099478785,
+          "valMae": 24.718239903450012,
+          "valSubMae": 24.718239903450012,
+          "bestMae": 24.718239903450012
+        },
+        {
+          "epoch": 7,
+          "trainLoss": 0.01006636084165684,
+          "valMae": 24.820438027381897,
+          "valSubMae": 24.820438027381897,
+          "bestMae": 24.718239903450012
+        }
+      ]
+    }
+  ],
+  "sparseValidationMae": 69.77106029750705,
+  "deltaVsLegacyMae": -3.358396937829255,
+  "binary": "C:\\Users\\kevion\\Desktop\\\u8c61\u68cb\u535a\u5f08\\catchess-go\\weights\\sparse_tree_v3pro32x460.bin",
+  "binaryBytes": 8709140,
+  "elapsedSeconds": 289.89000000001397
+}

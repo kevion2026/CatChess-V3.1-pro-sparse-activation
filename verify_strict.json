@@ -1,0 +1,1524 @@
+{
+  "exe": "catchess-go\\build\\dist_v31\\CatChess-V3.1-pro.exe",
+  "threads": 2,
+  "uci": [
+    "id name CatChess-V3.1-pro",
+    "id author GeoLite / CatChess",
+    "info string shared geometric search, 2 threads",
+    "uciok"
+  ],
+  "perft3": 79666,
+  "perft4": 3290240,
+  "opening": [
+    {
+      "depth": 13,
+      "score": 53,
+      "nodes": 437350,
+      "time": 1000,
+      "nps": 437350,
+      "bestmove": "b2g2",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move h2e2 score 37 depth 13"
+      ]
+    },
+    {
+      "depth": 12,
+      "score": 18,
+      "nodes": 431505,
+      "time": 1000,
+      "nps": 431505,
+      "bestmove": "b0c2",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move b2e2 score 18 depth 10"
+      ]
+    },
+    {
+      "depth": 11,
+      "score": 46,
+      "nodes": 406465,
+      "time": 1000,
+      "nps": 406465,
+      "bestmove": "b0c2",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move b0c2 score 46 depth 11"
+      ]
+    }
+  ],
+  "middle": [
+    {
+      "depth": 13,
+      "score": 630,
+      "nodes": 465738,
+      "time": 1000,
+      "nps": 465738,
+      "bestmove": "b2b9",
+      "plan": [
+        "info string v31plan root 3 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move b2b9 score 630 depth 13"
+      ]
+    },
+    {
+      "depth": 13,
+      "score": 635,
+      "nodes": 448507,
+      "time": 1000,
+      "nps": 448507,
+      "bestmove": "b2b9",
+      "plan": [
+        "info string v31plan root 3 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move b2b9 score 635 depth 13"
+      ]
+    },
+    {
+      "depth": 15,
+      "score": 629,
+      "nodes": 474691,
+      "time": 1000,
+      "nps": 474691,
+      "bestmove": "b2b9",
+      "plan": [
+        "info string v31plan root 3 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move b2b9 score 629 depth 15"
+      ]
+    }
+  ],
+  "tacticsLimit": {
+    "mode": "nodes1t",
+    "nodes": 50000
+  },
+  "mate": [
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 16,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "d8e8",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d8e8 score 29999 depth 1"
+      ],
+      "expected": "d8e8",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 52,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "h4f4",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move h4f4 score 29999 depth 1"
+      ],
+      "expected": "h4f4",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 33,
+      "time": 1,
+      "nps": 33000,
+      "bestmove": "f6d6",
+      "plan": [
+        "info string v31plan root 4 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move f6d6 score 29999 depth 1"
+      ],
+      "expected": "f6d6",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 13,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "e7f9",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move e7f9 score 29999 depth 1"
+      ],
+      "expected": "e7f9",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 23,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "g0f0",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move g0f0 score 29999 depth 1"
+      ],
+      "expected": "g0f0",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 11,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "e2e1",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move e2e1 score 29999 depth 1"
+      ],
+      "expected": "e2e1",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 24,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "a0f0",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move a0f0 score 29999 depth 1"
+      ],
+      "expected": "a0f0",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 26,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "d7e5",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d7e5 score 29999 depth 1"
+      ],
+      "expected": "d7e5",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 29,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "g9f9",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move g9f9 score 29999 depth 1"
+      ],
+      "expected": "g9f9",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 37,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "c9d9",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move c9d9 score 29999 depth 1"
+      ],
+      "expected": "c9d9",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 33,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "f3f2",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move f3f2 score 29999 depth 1"
+      ],
+      "expected": "f3f2",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 44,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "b9a7",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move b9a7 score 29999 depth 1"
+      ],
+      "expected": "b9a7",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 30,
+      "time": 1,
+      "nps": 30000,
+      "bestmove": "d8d7",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d8d7 score 29999 depth 1"
+      ],
+      "expected": "d8d7",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 41,
+      "time": 1,
+      "nps": 41000,
+      "bestmove": "g4g8",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move g4g8 score 29999 depth 1"
+      ],
+      "expected": "g4g8",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 24,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "d6f6",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d6f6 score 29999 depth 1"
+      ],
+      "expected": "d6f6",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 22,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "f4f7",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move f4f7 score 29999 depth 1"
+      ],
+      "expected": "f4f7",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 47,
+      "time": 1,
+      "nps": 47000,
+      "bestmove": "h9f9",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move h9f9 score 29999 depth 1"
+      ],
+      "expected": "h9f9",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 32,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "c0d0",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move c0d0 score 29999 depth 1"
+      ],
+      "expected": "c0d0",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 19,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "e1d2",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move e1d2 score 29999 depth 1"
+      ],
+      "expected": "e1d2",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 19,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "e9d9",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move e9d9 score 29999 depth 1"
+      ],
+      "expected": "e9d9",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 50,
+      "time": 1,
+      "nps": 50000,
+      "bestmove": "g4g7",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move g4g7 score 29999 depth 1"
+      ],
+      "expected": "g4g7",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 45,
+      "time": 1,
+      "nps": 45000,
+      "bestmove": "d8d9",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d8d9 score 29999 depth 1"
+      ],
+      "expected": "d8d9",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 33,
+      "time": 1,
+      "nps": 33000,
+      "bestmove": "c0d0",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move c0d0 score 29999 depth 1"
+      ],
+      "expected": "c0d0",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 41,
+      "time": 1,
+      "nps": 41000,
+      "bestmove": "c8c9",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move c8c9 score 29999 depth 1"
+      ],
+      "expected": "c8c9",
+      "hit": true
+    },
+    {
+      "depth": 1,
+      "score": 29999,
+      "nodes": 29,
+      "time": 0,
+      "nps": 0,
+      "bestmove": "e7d7",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move e7d7 score 29999 depth 1"
+      ],
+      "expected": "e7d7",
+      "hit": true
+    }
+  ],
+  "pika": [
+    {
+      "depth": 10,
+      "score": 68,
+      "nodes": 50000,
+      "time": 219,
+      "nps": 228310,
+      "bestmove": "b0c2",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move b0c2 score 68 depth 10"
+      ],
+      "blunder": "f6g8",
+      "pikaBest": "g4g5",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": -6,
+      "nodes": 50000,
+      "time": 233,
+      "nps": 214592,
+      "bestmove": "e2g2",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move e2g2 score -6 depth 9"
+      ],
+      "blunder": "c6g6",
+      "pikaBest": "f1b1",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": -1870,
+      "nodes": 50000,
+      "time": 174,
+      "nps": 287356,
+      "bestmove": "e0d0",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move e0d0 score -1870 depth 9"
+      ],
+      "blunder": "d5d1",
+      "pikaBest": "i4i5",
+      "avoided": true,
+      "goodMove": false
+    },
+    {
+      "depth": 10,
+      "score": -1936,
+      "nodes": 50000,
+      "time": 172,
+      "nps": 290697,
+      "bestmove": "e1f2",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move e1f2 score -1936 depth 10"
+      ],
+      "blunder": "e1d0",
+      "pikaBest": "e0d0",
+      "avoided": true,
+      "goodMove": false
+    },
+    {
+      "depth": 9,
+      "score": 19,
+      "nodes": 50000,
+      "time": 220,
+      "nps": 227272,
+      "bestmove": "h5f6",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move h5f6 score 19 depth 9"
+      ],
+      "blunder": "i0h0",
+      "pikaBest": "h5f4",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 10,
+      "score": -242,
+      "nodes": 50000,
+      "time": 163,
+      "nps": 306748,
+      "bestmove": "f0e0",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move f0e0 score -242 depth 10"
+      ],
+      "blunder": "g1f1",
+      "pikaBest": "f0e0",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 8,
+      "score": -75,
+      "nodes": 50000,
+      "time": 198,
+      "nps": 252525,
+      "bestmove": "f9e8",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move f9e8 score -75 depth 8"
+      ],
+      "blunder": "b3e3",
+      "pikaBest": "d9e8",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": 49,
+      "nodes": 50000,
+      "time": 183,
+      "nps": 273224,
+      "bestmove": "b0b7",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move b0b7 score 49 depth 9"
+      ],
+      "blunder": "e7g9",
+      "pikaBest": "b0b7",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 8,
+      "score": -13,
+      "nodes": 50000,
+      "time": 203,
+      "nps": 246305,
+      "bestmove": "a9c9",
+      "plan": [
+        "info string v31plan root 4 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move a9c9 score -13 depth 8"
+      ],
+      "blunder": "a9a7",
+      "pikaBest": "a9b9",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 8,
+      "score": -564,
+      "nodes": 50000,
+      "time": 199,
+      "nps": 251256,
+      "bestmove": "d9e8",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d9e8 score -564 depth 8"
+      ],
+      "blunder": "d9e8",
+      "pikaBest": "d1d2",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 8,
+      "score": -124,
+      "nodes": 50000,
+      "time": 213,
+      "nps": 234741,
+      "bestmove": "f1b1",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move f1b1 score -124 depth 8"
+      ],
+      "blunder": "f1c1",
+      "pikaBest": "f1b1",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": -1584,
+      "nodes": 50000,
+      "time": 167,
+      "nps": 299401,
+      "bestmove": "a3a4",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move a3a4 score -1584 depth 9"
+      ],
+      "blunder": "a3a4",
+      "pikaBest": "d4d2",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 10,
+      "score": -26,
+      "nodes": 50000,
+      "time": 214,
+      "nps": 233644,
+      "bestmove": "h7e7",
+      "plan": [
+        "info string v31plan root 4 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move h7e7 score -26 depth 10"
+      ],
+      "blunder": "c6c5",
+      "pikaBest": "h9g7",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": -623,
+      "nodes": 50000,
+      "time": 217,
+      "nps": 230414,
+      "bestmove": "h5g3",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move h5g3 score -623 depth 9"
+      ],
+      "blunder": "b6g6",
+      "pikaBest": "h5g3",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 11,
+      "score": -1808,
+      "nodes": 50000,
+      "time": 163,
+      "nps": 306748,
+      "bestmove": "h3h2",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move h3h2 score -1808 depth 11"
+      ],
+      "blunder": "c9a7",
+      "pikaBest": "h3g3",
+      "avoided": true,
+      "goodMove": false
+    },
+    {
+      "depth": 13,
+      "score": -2446,
+      "nodes": 50000,
+      "time": 157,
+      "nps": 318471,
+      "bestmove": "a7c9",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move a7c9 score -2446 depth 13"
+      ],
+      "blunder": "a7c9",
+      "pikaBest": "h3g3",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 9,
+      "score": 233,
+      "nodes": 50000,
+      "time": 175,
+      "nps": 285714,
+      "bestmove": "f9e9",
+      "plan": [
+        "info string v31plan root 1 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move f9e9 score 233 depth 9"
+      ],
+      "blunder": "h7h4",
+      "pikaBest": "h7f7",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 10,
+      "score": -641,
+      "nodes": 50000,
+      "time": 164,
+      "nps": 304878,
+      "bestmove": "d5d3",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d5d3 score -641 depth 10"
+      ],
+      "blunder": "e7c9",
+      "pikaBest": "d5d3",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 10,
+      "score": -599,
+      "nodes": 50000,
+      "time": 174,
+      "nps": 287356,
+      "bestmove": "d5d1",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d5d1 score -599 depth 10"
+      ],
+      "blunder": "d5d4",
+      "pikaBest": "c9e7",
+      "avoided": true,
+      "goodMove": false
+    },
+    {
+      "depth": 10,
+      "score": -1261,
+      "nodes": 50000,
+      "time": 153,
+      "nps": 326797,
+      "bestmove": "c9a7",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move c9a7 score -1261 depth 10"
+      ],
+      "blunder": "d3d1",
+      "pikaBest": "i7g5",
+      "avoided": true,
+      "goodMove": false
+    },
+    {
+      "depth": 12,
+      "score": -1483,
+      "nodes": 50000,
+      "time": 153,
+      "nps": 326797,
+      "bestmove": "g6i7",
+      "plan": [
+        "info string v31plan root 1 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move g6i7 score -1483 depth 12"
+      ],
+      "blunder": "g6e5",
+      "pikaBest": "f0e0",
+      "avoided": true,
+      "goodMove": false
+    },
+    {
+      "depth": 8,
+      "score": -28,
+      "nodes": 50000,
+      "time": 207,
+      "nps": 241545,
+      "bestmove": "i7d7",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move i7d7 score -28 depth 8"
+      ],
+      "blunder": "i7i4",
+      "pikaBest": "i7f7",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": -216,
+      "nodes": 50000,
+      "time": 209,
+      "nps": 239234,
+      "bestmove": "i2i0",
+      "plan": [
+        "info string v31plan root 2 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move i2i0 score -216 depth 9"
+      ],
+      "blunder": "i2i0",
+      "pikaBest": "i2i4",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 15,
+      "score": 0,
+      "nodes": 50000,
+      "time": 161,
+      "nps": 310559,
+      "bestmove": "f2f6",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move f2f6 score 0 depth 15"
+      ],
+      "blunder": "f2f6",
+      "pikaBest": "f2f1",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 9,
+      "score": -47,
+      "nodes": 50000,
+      "time": 180,
+      "nps": 277777,
+      "bestmove": "f2b2",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move f2b2 score -47 depth 9"
+      ],
+      "blunder": "f2b2",
+      "pikaBest": "f2f7",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 10,
+      "score": -161,
+      "nodes": 50000,
+      "time": 233,
+      "nps": 214592,
+      "bestmove": "d1d0",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d1d0 score -161 depth 10"
+      ],
+      "blunder": "b0b4",
+      "pikaBest": "d1e1",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 8,
+      "score": 0,
+      "nodes": 50000,
+      "time": 217,
+      "nps": 230414,
+      "bestmove": "d4d8",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d4d8 score 0 depth 8"
+      ],
+      "blunder": "d4d0",
+      "pikaBest": "d1e1",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 14,
+      "score": -2080,
+      "nodes": 50000,
+      "time": 152,
+      "nps": 328947,
+      "bestmove": "d8e8",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d8e8 score -2080 depth 14"
+      ],
+      "blunder": "d8e8",
+      "pikaBest": "d8d9",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 10,
+      "score": 201,
+      "nodes": 50000,
+      "time": 213,
+      "nps": 234741,
+      "bestmove": "e2e6",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move e2e6 score 201 depth 10"
+      ],
+      "blunder": "b0c2",
+      "pikaBest": "e2e6",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 8,
+      "score": 108,
+      "nodes": 50000,
+      "time": 244,
+      "nps": 204918,
+      "bestmove": "a0b0",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move a0b0 score 108 depth 8"
+      ],
+      "blunder": "c3c4",
+      "pikaBest": "a0b0",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": 42,
+      "nodes": 50000,
+      "time": 185,
+      "nps": 270270,
+      "bestmove": "g4g2",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move g4g2 score 42 depth 9"
+      ],
+      "blunder": "f6e6",
+      "pikaBest": "g4g2",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": -411,
+      "nodes": 50000,
+      "time": 177,
+      "nps": 282485,
+      "bestmove": "g4g2",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move g4g2 score -411 depth 9"
+      ],
+      "blunder": "g4g3",
+      "pikaBest": "f0e0",
+      "avoided": true,
+      "goodMove": false
+    },
+    {
+      "depth": 8,
+      "score": -29990,
+      "nodes": 22839,
+      "time": 65,
+      "nps": 351369,
+      "bestmove": "f1f2",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move f1f2 score -29990 depth 8"
+      ],
+      "blunder": "d2d1",
+      "pikaBest": "d0e1",
+      "avoided": true,
+      "goodMove": false
+    },
+    {
+      "depth": 11,
+      "score": -52,
+      "nodes": 50000,
+      "time": 208,
+      "nps": 240384,
+      "bestmove": "b9c7",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move b9c7 score -52 depth 11"
+      ],
+      "blunder": "c6c5",
+      "pikaBest": "b9c7",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 10,
+      "score": -275,
+      "nodes": 50000,
+      "time": 202,
+      "nps": 247524,
+      "bestmove": "b7h7",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move b7h7 score -275 depth 10"
+      ],
+      "blunder": "b7h7",
+      "pikaBest": "i7h7",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 9,
+      "score": -204,
+      "nodes": 50000,
+      "time": 197,
+      "nps": 253807,
+      "bestmove": "c8h8",
+      "plan": [
+        "info string v31plan root 3 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move c8h8 score -204 depth 9"
+      ],
+      "blunder": "g3f3",
+      "pikaBest": "i7i9",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": -1070,
+      "nodes": 50000,
+      "time": 181,
+      "nps": 276243,
+      "bestmove": "e7c5",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move e7c5 score -1070 depth 9"
+      ],
+      "blunder": "e7c5",
+      "pikaBest": "e7c9",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 11,
+      "score": 135,
+      "nodes": 50000,
+      "time": 210,
+      "nps": 238095,
+      "bestmove": "g4g5",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move g4g5 score 135 depth 11"
+      ],
+      "blunder": "c3c4",
+      "pikaBest": "g4g5",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": 141,
+      "nodes": 50000,
+      "time": 169,
+      "nps": 295857,
+      "bestmove": "b8e8",
+      "plan": [
+        "info string v31plan root 1 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move b8e8 score 141 depth 9"
+      ],
+      "blunder": "b8e8",
+      "pikaBest": "b8a8",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 13,
+      "score": 0,
+      "nodes": 50000,
+      "time": 152,
+      "nps": 328947,
+      "bestmove": "d4d9",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d4d9 score 0 depth 13"
+      ],
+      "blunder": "g0e2",
+      "pikaBest": "d4e4",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": 116,
+      "nodes": 50000,
+      "time": 181,
+      "nps": 276243,
+      "bestmove": "d0d6",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move d0d6 score 116 depth 9"
+      ],
+      "blunder": "f4g4",
+      "pikaBest": "f4e4",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 10,
+      "score": 188,
+      "nodes": 50000,
+      "time": 204,
+      "nps": 245098,
+      "bestmove": "g5g4",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move g5g4 score 188 depth 10"
+      ],
+      "blunder": "b7e7",
+      "pikaBest": "g5g4",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 10,
+      "score": 213,
+      "nodes": 50000,
+      "time": 211,
+      "nps": 236966,
+      "bestmove": "g5g4",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move g5g4 score 213 depth 10"
+      ],
+      "blunder": "c6c5",
+      "pikaBest": "g5g4",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 10,
+      "score": -26,
+      "nodes": 50000,
+      "time": 208,
+      "nps": 240384,
+      "bestmove": "h7e7",
+      "plan": [
+        "info string v31plan root 4 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move h7e7 score -26 depth 10"
+      ],
+      "blunder": "g6g5",
+      "pikaBest": "h9g7",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 7,
+      "score": -83,
+      "nodes": 50000,
+      "time": 235,
+      "nps": 212765,
+      "bestmove": "h7g7",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move h7g7 score -83 depth 7"
+      ],
+      "blunder": "f9e8",
+      "pikaBest": "c3b3",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": -155,
+      "nodes": 50000,
+      "time": 207,
+      "nps": 241545,
+      "bestmove": "g9g5",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move g9g5 score -155 depth 9"
+      ],
+      "blunder": "c9a7",
+      "pikaBest": "c4b4",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 8,
+      "score": -151,
+      "nodes": 50000,
+      "time": 209,
+      "nps": 239234,
+      "bestmove": "g9g7",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move g9g7 score -151 depth 8"
+      ],
+      "blunder": "g9g7",
+      "pikaBest": "h5f6",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 9,
+      "score": 58,
+      "nodes": 50000,
+      "time": 208,
+      "nps": 240384,
+      "bestmove": "h5f4",
+      "plan": [
+        "info string v31plan root 1 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move h5f4 score 58 depth 9"
+      ],
+      "blunder": "e9f9",
+      "pikaBest": "h5f4",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 8,
+      "score": -266,
+      "nodes": 50000,
+      "time": 206,
+      "nps": 242718,
+      "bestmove": "a6a5",
+      "plan": [
+        "info string v31plan root 1 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move a6a5 score -266 depth 8"
+      ],
+      "blunder": "e6e5",
+      "pikaBest": "i6i5",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 8,
+      "score": -796,
+      "nodes": 50000,
+      "time": 209,
+      "nps": 239234,
+      "bestmove": "c4c2",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move c4c2 score -796 depth 8"
+      ],
+      "blunder": "g3g2",
+      "pikaBest": "f8f9",
+      "avoided": true,
+      "goodMove": false
+    },
+    {
+      "depth": 10,
+      "score": -1124,
+      "nodes": 50000,
+      "time": 175,
+      "nps": 285714,
+      "bestmove": "a7c9",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move a7c9 score -1124 depth 10"
+      ],
+      "blunder": "f9f8",
+      "pikaBest": "a7c9",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 10,
+      "score": -1540,
+      "nodes": 50000,
+      "time": 171,
+      "nps": 292397,
+      "bestmove": "f8e8",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move f8e8 score -1540 depth 10"
+      ],
+      "blunder": "a7c9",
+      "pikaBest": "e4c4",
+      "avoided": true,
+      "goodMove": false
+    },
+    {
+      "depth": 10,
+      "score": -151,
+      "nodes": 50000,
+      "time": 200,
+      "nps": 250000,
+      "bestmove": "b3b4",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move b3b4 score -151 depth 10"
+      ],
+      "blunder": "b3i3",
+      "pikaBest": "g5e5",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 8,
+      "score": -200,
+      "nodes": 50000,
+      "time": 213,
+      "nps": 234741,
+      "bestmove": "b5b8",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move b5b8 score -200 depth 8"
+      ],
+      "blunder": "c5d5",
+      "pikaBest": "c5h5",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": 83,
+      "nodes": 50000,
+      "time": 205,
+      "nps": 243902,
+      "bestmove": "a9b9",
+      "plan": [
+        "info string v31plan root 4 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move a9b9 score 83 depth 9"
+      ],
+      "blunder": "a9b9",
+      "pikaBest": "f5f1",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 10,
+      "score": 148,
+      "nodes": 50000,
+      "time": 189,
+      "nps": 264550,
+      "bestmove": "f1e1",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move f1e1 score 148 depth 10"
+      ],
+      "blunder": "e8g9",
+      "pikaBest": "b9b1",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 4,
+      "score": -29992,
+      "nodes": 809,
+      "time": 2,
+      "nps": 404500,
+      "bestmove": "a6a5",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move a6a5 score -29992 depth 4"
+      ],
+      "blunder": "a6a5",
+      "pikaBest": "c5e7",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 8,
+      "score": -298,
+      "nodes": 50000,
+      "time": 168,
+      "nps": 297619,
+      "bestmove": "b8c6",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move b8c6 score -298 depth 8"
+      ],
+      "blunder": "b8c6",
+      "pikaBest": "h6e6",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 9,
+      "score": 28,
+      "nodes": 50000,
+      "time": 221,
+      "nps": 226244,
+      "bestmove": "e7e8",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move e7e8 score 28 depth 9"
+      ],
+      "blunder": "e7e8",
+      "pikaBest": "b3c3",
+      "avoided": false,
+      "goodMove": false
+    },
+    {
+      "depth": 8,
+      "score": 0,
+      "nodes": 50000,
+      "time": 225,
+      "nps": 222222,
+      "bestmove": "b5b7",
+      "plan": [
+        "info string v31plan root 4 reordered 1",
+        "info string v31plan shallow 0",
+        "info string v31root move b5b7 score 0 depth 8"
+      ],
+      "blunder": "b5b6",
+      "pikaBest": "b5d5",
+      "avoided": true,
+      "goodMove": true
+    },
+    {
+      "depth": 9,
+      "score": -248,
+      "nodes": 50000,
+      "time": 195,
+      "nps": 256410,
+      "bestmove": "e8d8",
+      "plan": [
+        "info string v31plan root 0 reordered 0",
+        "info string v31plan shallow 0",
+        "info string v31root move e8d8 score -248 depth 9"
+      ],
+      "blunder": "e8a8",
+      "pikaBest": "e8d8",
+      "avoided": true,
+      "goodMove": true
+    }
+  ],
+  "mateHit": 25,
+  "pikaAvoid": 46,
+  "pikaExactBest": 15,
+  "pikaAvoidStrict": 36,
+  "staticParity": {
+    "positions": 87,
+    "maxAbsCp": 0
+  },
+  "peakMiB": 299.76,
+  "strictFailures": []
+}

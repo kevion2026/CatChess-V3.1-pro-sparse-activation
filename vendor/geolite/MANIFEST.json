@@ -1,0 +1,72 @@
+{
+  "generatedAtUtc": "2026-12-27T00:33:50.216880+00:00",
+  "sourceDir": "C:\\Users\\kevion\\Desktop\\象棋博弈\\GeoLite象棋",
+  "fileCount": 13,
+  "files": [
+    {
+      "path": "flash2_features.h",
+      "sha256": "27ead17343ad1d26c5c17655a182a5d14a4db27f2eb0421f6dc2a5e3e27605c0",
+      "size": 4235
+    },
+    {
+      "path": "geo45.h",
+      "sha256": "a023e47c8ead3aa617dadce901aeb5bcc3bec6a19b80e69cdabcd9ee71cde4fe",
+      "size": 152129
+    },
+    {
+      "path": "geo_eval.h",
+      "sha256": "3e123c01e46ec3dfda217cff160f829566d996bf4b88a4984e2e2e61e72bd369",
+      "size": 18214
+    },
+    {
+      "path": "linear_weight_aug.h",
+      "sha256": "cbb61fe470d915335dd34bd4a28013a85ddc4431134f0c1c14f8ec77cf2a05b8",
+      "size": 15811
+    },
+    {
+      "path": "v3_exact_lines.h",
+      "sha256": "8ae741e981384f88ab7e5978e4e64fb6d5761fecb31cfe850c8d88918a8cb265",
+      "size": 3732
+    },
+    {
+      "path": "v3_next3_features.h",
+      "sha256": "e89589f3a10f289d6b7fbac838666aed740b03782c121707e175b46fb6ee078d",
+      "size": 2456
+    },
+    {
+      "path": "v4pro_check.h",
+      "sha256": "700ec34023434c0f2cb5cf953bdedbe0d773718441bd9250e1a72e65ba9fbb0d",
+      "size": 1744
+    },
+    {
+      "path": "v4pro_lines.h",
+      "sha256": "e24e9b76fc43998d49af7b34532cbebe7f4c52695d8805e5917b5164da82cfa8",
+      "size": 4382
+    },
+    {
+      "path": "v4pro_moves.h",
+      "sha256": "66a14eb5e239ba26cd45939c4034264faa804b08b4bcc4783cde8e8000ea5b62",
+      "size": 2495
+    },
+    {
+      "path": "v5_geometry.h",
+      "sha256": "4e3722d695be431eed6c82d8e97617d8c4b460782aabbb11bf5439a333b75ec7",
+      "size": 26354
+    },
+    {
+      "path": "v5_lazy_acc.h",
+      "sha256": "0476eb1c6b6d0e4a24d997450bb2f7761208a4e1bbc98070be64aab317fef7e0",
+      "size": 1492
+    },
+    {
+      "path": "v5_mate.h",
+      "sha256": "37dbb4f309881ab6b8ad0656b3df53bad95719a498bb6268e9a4d0efc4d0c276",
+      "size": 2693
+    },
+    {
+      "path": "v5_shared_table.h",
+      "sha256": "67d61618f13fb42a12c009ee170ac00c78eb44348d896793b7c3e7824857a9ae",
+      "size": 4112
+    }
+  ]
+}

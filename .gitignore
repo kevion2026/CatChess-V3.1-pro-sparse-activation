@@ -1,0 +1,6 @@
+build/
+.gotmp/
+__pycache__/
+*.pyc
+*.o
+*.d

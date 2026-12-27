@@ -1,0 +1,79 @@
+[
+  {
+    "tag": "s1_v3pro_vs_mclean",
+    "note": "Clean baseline B0 (NoPlan+VOTE_CLEAN+fixes) vs V3-pro release",
+    "pairs": 12,
+    "games": 24,
+    "candidateScorePct": 45.83,
+    "wins": 7,
+    "draws": 8,
+    "losses": 9,
+    "pairedBootstrap95": [
+      0.2917,
+      0.625
+    ],
+    "reasons": {
+      "mate/stalemate": 15,
+      "plycap": 5,
+      "perpetual_check": 1,
+      "threefold": 3
+    },
+    "candidateSha256": "be721d5d973f59aa56e8219d27b2c192dc3b945e050d71fefece83acd7c22d08",
+    "referenceSha256": "b8a397d0d85c265fc51e65138e24798156d48c86cecbe5ae54e35eab6195578b",
+    "ratingValid": true,
+    "complete": true,
+    "wallSeconds": 370.1,
+    "file": "C:\\Users\\kevion\\Desktop\\象棋博弈\\catchess-go\\match\\s1_ablation\\s1_v3pro_vs_mclean.json"
+  },
+  {
+    "tag": "s1_mclean_vs_planro",
+    "note": "Single-variable: root plan reorder ON vs OFF on identical clean base",
+    "pairs": 12,
+    "games": 24,
+    "candidateScorePct": 45.83,
+    "wins": 5,
+    "draws": 12,
+    "losses": 7,
+    "pairedBootstrap95": [
+      0.3542,
+      0.5833
+    ],
+    "reasons": {
+      "mate/stalemate": 10,
+      "plycap": 9,
+      "threefold": 3,
+      "perpetual_check": 2
+    },
+    "candidateSha256": "9c321c1e3387bd2eac744bc31e40fc524e6573c5acefcca587928fa917a8c33d",
+    "referenceSha256": "be721d5d973f59aa56e8219d27b2c192dc3b945e050d71fefece83acd7c22d08",
+    "ratingValid": true,
+    "complete": true,
+    "wallSeconds": 441.9,
+    "file": "C:\\Users\\kevion\\Desktop\\象棋博弈\\catchess-go\\match\\s1_ablation\\s1_mclean_vs_planro.json"
+  },
+  {
+    "tag": "s1_mclean_vs_cyc",
+    "note": "Single-variable: V31_CYCLE_RULE_SCORE ON vs OFF on identical clean base",
+    "pairs": 12,
+    "games": 24,
+    "candidateScorePct": 62.5,
+    "wins": 11,
+    "draws": 8,
+    "losses": 5,
+    "pairedBootstrap95": [
+      0.5,
+      0.75
+    ],
+    "reasons": {
+      "threefold": 2,
+      "plycap": 6,
+      "mate/stalemate": 16
+    },
+    "candidateSha256": "4d28d1a1f9de539d8a280525ce3c6612db01f2922297f8b472fba0fd3e4a370c",
+    "referenceSha256": "be721d5d973f59aa56e8219d27b2c192dc3b945e050d71fefece83acd7c22d08",
+    "ratingValid": true,
+    "complete": true,
+    "wallSeconds": 385.5,
+    "file": "C:\\Users\\kevion\\Desktop\\象棋博弈\\catchess-go\\match\\s1_ablation\\s1_mclean_vs_cyc.json"
+  }
+]
